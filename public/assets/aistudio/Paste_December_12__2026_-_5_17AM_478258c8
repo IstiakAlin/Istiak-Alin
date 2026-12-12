@@ -1,0 +1,1322 @@
+The reference image represents a minimalist, premium, typography-driven personal portfolio. Its strongest design characteristics are oversized typography, generous white space, editorial layouts, a monochrome color scheme, carefully arranged project showcases, and a structured presentation of professional services and credibility.
+
+I recommend retaining this visual identity while adapting the website into a professional portfolio for a Computer Science graduate specializing in Software Engineering, Artificial Intelligence, Machine Learning, and Research & Development.
+
+The objective is to create a website that looks like a premium creative agency portfolio but communicates the technical expertise, research experience, professional personality, and career ambitions of a software engineer.
+
+Below is a detailed, copy-ready master prompt for Google AI Studio (Gemini) using Vibe Coding.
+
+1. Portfolio design specifications
+
+
+
+
+
+
+
+
+
+
+Overall Theme
+
+Minimalist, modern, editorial, premium, sophisticated, and technology-oriented. Inspired by high-end Swiss graphic design, contemporary architecture, and modern creative portfolios.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Color Palette
+
+Predominantly white, black, and neutral grey, with a subtle electric blue accent for interactive technology elements.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Layout Structure
+
+Single-page scrolling portfolio with a bold hero, profile introduction, selected projects, technical expertise, research, experience, testimonials or recognition, articles, and contact.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Navigation Style
+
+Minimal sticky navigation with a compact text-based logo, simple section links, and a contrasting Contact button.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Typography Preferences
+
+Modern geometric sans-serif fonts, oversized bold headlines, clean body text, and restrained uppercase metadata.
+
+
+
+Color system
+Use the following color values consistently throughout the website.
+Color	Hex code	Application
+Pure White	#FFFFFF	Main background
+Deep Black	#080808	Headlines and text
+Charcoal	#222222	Secondary headings
+Soft Grey	#F2F2F2	Project backgrounds
+Medium Grey	#858585	Supporting text
+Light Grey	#E6E6E6	Borders and dividers
+Electric Blue	#315EFF	Interactive accent
+
+Important: Avoid excessive colors, gradients, shadows, colorful cards, and decorative effects. The design should feel expensive because of its typography, spacing, proportions, and composition.
+Typography system
+Recommended fonts:
+- Primary: Inter or Manrope.
+- Display: Space Grotesk.
+- Body: Inter.
+- Technical metadata: IBM Plex Mono.
+Typography hierarchy:
+Element	Desktop size	Weight
+Main hero heading	100–120px	700–800
+Section heading	48–64px	700
+Project title	18–22px	600
+Body text	15–17px	400
+Navigation	12–14px	500
+Metadata	10–12px	400
+
+Use responsive typography with clamp() so text scales naturally across desktop, tablet, and mobile.
+
+2. Detailed layout structure and key sections
+The portfolio should follow this exact section order.
+Section 01 — Navigation and header
+
+
+
+
+
+
+
+
+windytoolbox.com
+
+
+Purpose: Help visitors navigate the portfolio without distracting them from the content.
+
+Design requirements:
+- Place a small personal brand logo in the top-left corner.
+- Use a text-based logo such as IA. or ISTIAK AHMED ALIN.
+- Navigation items: Home, About, Projects, Research, Experience, Contact.
+- Add a black Contact button on the right.
+- Use a sticky header that remains visible while scrolling.
+- Header background should be white with subtle transparency or a clean solid background.
+- Add a very thin bottom border when appropriate.
+- On mobile, replace navigation links with a compact hamburger menu.
+- Smooth-scroll to each section when a navigation item is clicked.
+Section 02 — Hero section
+
+
+
+
+
+
+
+
+awwwards.com
+
+
+Purpose: Immediately communicate who the person is and what they do.
+
+This is the most important section of the website.
+
+Design:
+- Place the person's name in exceptionally large, bold typography.
+- Use almost the entire available horizontal width.
+- Keep the background white.
+- Place a small availability indicator near the top.
+- Add professional metadata beneath the name.
+- Include a short, impactful introduction.
+- Avoid traditional boxed hero layouts.
+Suggested content:
+
+Main heading:
+
+ISTIAK AHMED ALIN
+
+Professional identity:
+
+Software Engineer · AI & ML · IEEE Researcher
+
+Introduction:
+
+"Building intelligent software, exploring emerging technologies, and transforming complex ideas into practical digital solutions."
+
+Add three small information columns:
+Category	Content
+Location	Dhaka, Bangladesh
+Expertise	Software Engineering & AI
+Availability	Open to opportunities
+
+Add two action buttons:
+- Explore My Work
+- Download CV
+The CV button must download an actual uploaded CV or a configured PDF file. Do not create a fake download action.
+Section 03 — Profile introduction / About Me
+
+
+
+
+
+
+
+
+commonprefix.com
+
+
+Purpose: Give visitors a personal connection and introduce the professional behind the projects.
+
+Layout:
+- Two-column design on desktop.
+- Large professional portrait on one side.
+- Biography and professional information on the other side.
+- Light grey background for the image area.
+- No decorative frame around the photograph.
+- On mobile, stack the image above the text.
+Suggested content:
+
+Heading: A little about me.
+
+"I'm a Computer Science and Engineering graduate with a strong interest in Software Engineering, Artificial Intelligence, Machine Learning, and Research & Development.
+
+I enjoy exploring complex technical challenges, developing practical solutions, and continuously expanding my knowledge of emerging technologies.
+
+My experience includes developing software applications, experimenting with machine learning architectures, and contributing to academic research. I believe in building technology that is not only technically sound but also meaningful and useful in the real world."
+
+Include a small facts area:
+- Education: B.Sc. in Computer Science & Engineering, BRAC University.
+- Graduation: 2025.
+- Research: IEEE-published researcher.
+- Interests: AI, ML, Computer Vision, Software Engineering, and Cybersecurity.
+Include a small link: More About Me →
+Section 04 — Selected Projects
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+17
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Core portfolio section
+Purpose: Demonstrate actual technical capabilities through completed projects.
+
+This section should be visually similar to the Selected Works section in the reference image.
+Layout and design
+- Two-column project grid on desktop.
+- One-column grid on mobile.
+- Large project preview images.
+- Each project should have its own visual identity.
+- Use consistent image dimensions and spacing.
+- Display project name and technical category below the image.
+- Add a subtle hover effect.
+- Clicking a project should open a dedicated project detail page or modal.
+Suggested project categories
+Project	Category
+Crop Pest Recognition Using VGG19-KAN	Artificial Intelligence / Computer Vision
+GhewMeaw	Full-Stack Web Development
+Intelligent Data Analysis System	Data Science
+Raspberry Pi Ultrasonic Detection	IoT / Embedded Systems
+Personal AI Experimentation	Machine Learning
+Research-Based Software Solutions	Research & Development
+
+These are suggested portfolio entries based on known work and interests. Only publish projects that have actual supporting materials.
+Project card information
+Every project card should contain:
+1. Project thumbnail or screenshot.
+2. Project title.
+3. Project category.
+4. Short description.
+5. Technologies used.
+6. View Project link.
+7. GitHub repository link, if publicly available.
+Project details page
+When a visitor clicks a project, show:
+- Project overview.
+- Problem statement.
+- Objectives.
+- Proposed solution.
+- System architecture.
+- Technologies and tools.
+- Development process.
+- Screenshots and demonstrations.
+- Challenges and solutions.
+- Results and outcomes.
+- GitHub repository.
+- Live demonstration, if available.
+Do not invent project results, performance statistics, or repository URLs.
+Section 05 — Technical expertise and services
+
+
+
+
+
+
+
+
+awwwards.com
+
+
+Purpose: Clearly communicate the professional capabilities offered.
+
+Use a structured horizontal list rather than colorful service cards.
+
+Include four primary categories:
+
+01 — Software Engineering
+- Frontend development.
+- Backend development.
+- API development and integration.
+- Database management.
+- Application architecture.
+- Software problem-solving.
+02 — Artificial Intelligence & Machine Learning
+- Machine learning.
+- Deep learning.
+- Computer vision.
+- Model development and experimentation.
+- Neural network architectures.
+- AI-powered applications.
+03 — Research & Development
+- Academic research.
+- Technical literature reviews.
+- Research experimentation.
+- Model evaluation.
+- Research paper preparation.
+- Emerging technology exploration.
+04 — Data & Technical Solutions
+- Python programming.
+- SQL and database operations.
+- Data processing.
+- Analytical problem-solving.
+- Automation.
+- Technical documentation.
+Each category should have:
+- A two-digit number.
+- A bold heading.
+- A concise description.
+- A small supporting image or technical illustration on the right.
+- A subtle divider separating each row.
+Hovering over a service should produce a subtle visual response.
+Section 06 — Technical skills
+Purpose: Allow recruiters and technical professionals to quickly evaluate technical strengths.
+
+Use a clean typographic layout.
+
+Organize the skills into categories:
+Category	Technologies
+Programming	Python, JavaScript, Java, C
+Web Development	HTML, CSS, JavaScript, React
+AI & ML	TensorFlow, PyTorch, Scikit-learn
+Computer Vision	OpenCV, CNN, VGG19
+Database	MySQL, SQL
+Tools	Git, GitHub, VS Code
+Research	IEEE publication, experimentation, literature review
+
+Visual presentation:
+- Avoid skill percentage bars.
+- Avoid arbitrary proficiency ratings.
+- Use clean text labels.
+- Use small monochrome technology icons where appropriate.
+- Group related skills together.
+- Highlight important technologies using subtle blue accents.
+Section 07 — Research and publications
+
+
+
+
+
+
+
+
+blog.csdn.net
+
+
+Purpose: Establish academic credibility and distinguish the portfolio from a conventional developer website.
+
+This section deserves special attention because an IEEE publication is an important professional achievement.
+
+Featured publication:
+
+"Refining Crop Pest Recognition Performance through Dynamically Adaptable Activation Patterns of Kolmogorov Arnold Networks"
+
+Publication information:
+- Publisher: IEEE.
+- Research area: Artificial Intelligence and Computer Vision.
+- Research topic: Crop pest recognition.
+- Architecture: VGG19-KAN.
+- Dataset: IP102.
+- Research focus: Improving crop pest recognition using Kolmogorov-Arnold Networks.
+Design:
+- Large publication title.
+- Small IEEE publication label.
+- Abstract or concise research summary.
+- Research methodology.
+- Relevant architecture diagram.
+- Dataset information.
+- Key findings, accurately reflecting the published paper.
+- Read Publication button linking to the actual IEEE Xplore paper.
+Use this actual publication link:
+
+https://ieeexplore.ieee.org/document/10940339
+
+Also include a separate area for:
+- Ongoing research.
+- Research interests.
+- Technical experiments.
+- Future research directions.
+Clearly distinguish published research from ongoing or proposed research.
+Section 08 — Professional experience
+Purpose: Demonstrate career development and real-world professional experience.
+
+Use a minimalist timeline.
+
+Each entry should contain:
+- Position title.
+- Company name.
+- Employment period.
+- Employment type.
+- Short responsibilities.
+- Technologies or skills used.
+Possible experience entries should be populated using verified employment history.
+
+For example:
+
+Support Engineer
+
+Responsibilities may include technical support, troubleshooting, system-related problem-solving, and customer assistance, but only include duties that accurately reflect the actual role.
+
+Also include previous Research & Development experience if applicable.
+
+Use a vertical timeline with subtle connecting lines and clean typography.
+Section 09 — Achievements and professional credibility
+
+
+
+
+
+
+
+
+pt.wix.com
+
+
+Purpose: Build trust through verifiable professional achievements.
+
+Include:
+- IEEE research publication.
+- Academic achievements.
+- Technical certifications.
+- Relevant professional experience.
+- Notable projects.
+- Recognitions and awards.
+Use small monochrome logo treatments and clean typography.
+
+Do not invent partner companies, client logos, testimonials, awards, or numerical achievement statistics.
+Section 10 — Testimonials
+
+
+
+
+
+
+
+
+dribbble.com
+
+
+Purpose: Provide social proof and professional credibility.
+
+Use a horizontal testimonial slider.
+
+Each testimonial should include:
+- Actual person's name.
+- Professional designation.
+- Company or institution, if appropriate.
+- Short testimonial.
+- Small portrait, with permission.
+Provide navigation arrows and swipe support on mobile.
+
+If verified testimonials are not available, hide this section rather than filling it with fabricated reviews.
+Section 11 — Frequently Asked Questions
+Purpose: Answer common questions from recruiters, employers, collaborators, and potential clients.
+
+Use an accordion layout.
+
+Suggested questions:
+1. What areas do you specialize in?
+2. What technologies do you work with?
+3. Are you open to software engineering opportunities?
+4. Can you collaborate on AI/ML research projects?
+5. Where can I find your published research?
+6. Are you available for freelance or collaborative projects?
+Behavior:
+- Clicking a question expands its answer.
+- Clicking again collapses it.
+- Use plus and minus icons.
+- Allow only one open item at a time.
+- Include subtle transitions.
+Section 12 — Blog and technical articles
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+9
+
+
+
+
+
+
+
+
+
+
+
+Purpose: Demonstrate technical knowledge, curiosity, and continuous learning.
+
+Include a three-column article grid on desktop and a single-column layout on mobile.
+
+Suggested topics:
+- Understanding Kolmogorov-Arnold Networks.
+- Exploring Computer Vision Architectures.
+- Practical Applications of Machine Learning.
+- Software Engineering Best Practices.
+- Learning AI Through Research and Experimentation.
+Each article should include:
+- Cover image.
+- Publication date.
+- Category.
+- Article title.
+- Short description.
+- Read Article link.
+Articles should open dedicated reading pages.
+
+Only show published articles. Clearly label drafts or experimental notes if included.
+Section 13 — Contact section
+
+
+
+
+
+
+
+
+awwwards.com
+
+
+Purpose: Convert visitor interest into actual professional communication.
+
+Use an oversized heading:
+
+Have an interesting project or idea in mind?
+
+Supporting text:
+
+"Let's connect, exchange ideas, and explore opportunities to build something meaningful together."
+
+Display a large clickable email address.
+
+Include a working contact form with:
+- Full name.
+- Email address.
+- Subject.
+- Message.
+- Submit button.
+Functional requirements:
+- Validate required fields.
+- Validate email format.
+- Display a loading state while submitting.
+- Display success and error messages.
+- Connect to an actual backend or configured email service.
+- Never display a success message if the submission has failed.
+Also include social links:
+- LinkedIn.
+- GitHub.
+- Email.
+- Other verified professional profiles.
+Section 14 — Footer
+Use a large typography-based footer inspired by the reference image.
+
+Include:
+- Personal name in oversized typography.
+- Short professional tagline.
+- Quick navigation.
+- Social media links.
+- Email address.
+- Copyright information.
+- Back to top button.
+Keep the footer visually minimal and consistent with the header.
+
+3. Navigation and interaction specifications
+The portfolio must not simply look attractive. Every interactive element should work correctly.
+Element	Required behavior
+Logo	Navigate to homepage
+Navigation links	Smooth-scroll to sections
+Contact button	Navigate to contact section
+Download CV	Download actual PDF
+Project cards	Open project details
+GitHub links	Open actual repositories
+IEEE link	Open publication
+FAQ	Expand and collapse
+Blog cards	Open article pages
+Contact form	Submit data to configured service
+Social icons	Open corresponding profiles
+Back to top	Scroll to top
+Mobile menu	Open and close correctly
+
+Animation and motion design
+Use animation as an enhancement, not as decoration.
+
+Recommended animations:
+1. Hero entrance: Main name appears with a subtle fade and upward movement.
+2. Text reveal: Section headings reveal as they enter the viewport.
+3. Project hover: Images scale slightly, approximately 1.02–1.04.
+4. Navigation: Smooth scrolling and subtle active-section indication.
+5. Image transitions: Gentle fade-in.
+6. FAQ: Smooth accordion expansion.
+7. Buttons: Subtle background or color transitions.
+8. Page loading: Avoid long loading animations; prioritize fast content rendering.
+Use CSS transitions and lightweight animation libraries where necessary.
+
+Respect the user's reduced-motion accessibility preference.
+
+4. Responsive design requirements
+The portfolio must be designed for desktop first while remaining fully responsive.
+
+
+
+
+
+
+
+
+
+
+Desktop
+
+1440px and above
+
+
+
+
+
+
+
+
+
+
+
+Tablet
+
+768–1024px
+
+
+
+
+
+
+
+
+
+
+
+Mobile
+
+320–767px
+
+
+Desktop
+- Maximum content width around 1440px.
+- Generous horizontal margins.
+- Two-column project grid.
+- Large hero typography.
+- Multi-column footer.
+- Sticky navigation.
+Tablet
+- Reduce heading sizes.
+- Maintain readable whitespace.
+- Two-column project layout when space permits.
+- Adjust image proportions.
+- Simplify navigation if necessary.
+Mobile
+- Single-column content.
+- Smaller hero typography using responsive scaling.
+- Hamburger navigation.
+- Full-width project images.
+- Stacked About section.
+- Touch-friendly buttons.
+- No horizontal overflow.
+- Readable body text.
+- Properly sized form fields.
+
+5. Technical implementation requirements for Gemini Studio
+I recommend using the following technology stack.
+Technology	Purpose
+React	Component-based frontend
+TypeScript	Type safety
+Tailwind CSS	Styling and responsive design
+Framer Motion	Smooth animations
+Lucide React	Minimalist icons
+React Router	Multi-page navigation
+EmailJS or backend API	Contact form integration
+
+Project architecture
+Organize the project into reusable components.
+
+src/
+├── assets/
+│   ├── images/
+│   ├── projects/
+│   └── icons/
+│
+├── components/
+│   ├── Navbar.tsx
+│   ├── Hero.tsx
+│   ├── About.tsx
+│   ├── ProjectCard.tsx
+│   ├── Projects.tsx
+│   ├── Services.tsx
+│   ├── Skills.tsx
+│   ├── Research.tsx
+│   ├── Experience.tsx
+│   ├── Achievements.tsx
+│   ├── Testimonials.tsx
+│   ├── FAQ.tsx
+│   ├── Blog.tsx
+│   ├── Contact.tsx
+│   └── Footer.tsx
+│
+├── pages/
+│   ├── Home.tsx
+│   ├── ProjectDetails.tsx
+│   └── ArticleDetails.tsx
+│
+├── data/
+│   ├── projects.ts
+│   ├── skills.ts
+│   ├── experience.ts
+│   ├── publications.ts
+│   └── articles.ts
+│
+├── hooks/
+├── styles/
+├── App.tsx
+└── main.tsx
+
+
+
+Development rules
+1. Use reusable React components instead of placing the entire website in one file.
+2. Keep project information in separate data files.
+3. Maintain consistent spacing, typography, and colors.
+4. Use semantic HTML elements.
+5. Optimize images using WebP or AVIF where possible.
+6. Lazy-load images below the fold.
+7. Use accessible navigation and keyboard interactions.
+8. Add proper page titles and meta descriptions.
+9. Implement SEO-friendly URLs for projects and articles.
+10. Avoid unnecessary dependencies.
+11. Do not use placeholder links for functional buttons.
+12. Do not invent professional credentials or achievements.
+13. Ensure the website works without console errors.
+
+6. Copy-ready master prompt for Google Gemini Studio
+The following is the main prompt I recommend submitting to Gemini Studio. It combines the visual direction, content strategy, component architecture, interactions, and development requirements into one implementation brief.
+MASTER PROMPT: BUILD A PREMIUM PERSONAL PORTFOLIO WEBSITE
+ROLE AND OBJECTIVE
+Act as a senior UI/UX designer, creative director, and experienced full-stack frontend developer.
+
+Your task is to design and develop a complete, production-quality personal portfolio website using Google AI Studio (Gemini) with Vibe Coding.
+
+I have provided a reference portfolio screenshot. Carefully analyze its visual design, typography, whitespace, layout, project presentation, navigation, and overall aesthetic.
+
+Use that reference as the primary design inspiration. Do not simply copy it. Reinterpret its visual identity into an original, sophisticated personal portfolio for a Software Engineer specializing in Artificial Intelligence, Machine Learning, Computer Vision, and Research & Development.
+
+The website should feel like a premium creative professional's portfolio combined with the technical credibility of an experienced software engineer.
+
+The final product must be visually exceptional, fully responsive, functional, maintainable, and ready for deployment.
+
+1. OVERALL DESIGN DIRECTION
+Create a minimalist, editorial, modern, premium, and typography-focused portfolio.
+
+Design inspiration:
+- Swiss graphic design.
+- Modern editorial layouts.
+- Premium creative agency websites.
+- Minimalist architecture portfolios.
+- Contemporary technology company websites.
+The website must communicate:
+- Professionalism.
+- Technical expertise.
+- Creativity.
+- Intelligence.
+- Research capability.
+- Attention to detail.
+- A strong personal identity.
+Avoid:
+- Generic developer portfolio templates.
+- Excessive gradients.
+- Colorful dashboard-style cards.
+- Excessive shadows.
+- Unnecessary glassmorphism.
+- Cartoon illustrations.
+- Oversized decorative icons.
+- Unnecessary animations.
+- Cluttered layouts.
+Whitespace, typography, composition, and image quality should be the main design features.
+2. COLOR PALETTE
+Use a restrained monochromatic color palette.
+
+Primary background: #FFFFFF
+Primary text: #080808
+Secondary text: #858585
+Secondary background: #F2F2F2
+Border: #E6E6E6
+Accent: #315EFF
+
+Use black and white as the dominant colors. Electric blue should only appear in small interactive details, selected links, or subtle highlights.
+
+Maintain consistent color usage throughout the entire website.
+3. TYPOGRAPHY
+Use:
+- Space Grotesk for large display headings.
+- Inter or Manrope for body text.
+- IBM Plex Mono for technical labels and metadata.
+The hero heading must be exceptionally large, bold, and visually dominant.
+
+Use a strong typographic hierarchy with responsive font sizing through CSS clamp().
+
+Keep paragraph widths controlled for comfortable readability.
+
+Use uppercase labels and small metadata sparingly.
+4. HEADER AND NAVIGATION
+Create a minimal sticky navigation bar.
+
+Left:
+Personal logo: IA. or ISTIAK AHMED ALIN.
+
+Center:
+Home | About | Projects | Research | Experience | Contact.
+
+Right:
+A black Contact button.
+
+Requirements:
+- Smooth-scroll navigation.
+- Active-section indicator.
+- Subtle hover transitions.
+- Mobile hamburger menu.
+- Accessible keyboard controls.
+- Responsive behavior.
+- No unnecessary navigation backgrounds or decorative effects.
+5. HERO SECTION
+Create an impactful opening section inspired by the oversized typography in the provided reference.
+
+Display:
+
+ISTIAK AHMED ALIN
+
+Professional designation:
+
+SOFTWARE ENGINEER · AI & ML · IEEE RESEARCHER
+
+Introduction:
+
+"Building intelligent software, exploring emerging technologies, and transforming complex ideas into practical digital solutions."
+
+Add three small metadata columns:
+
+Location: Dhaka, Bangladesh.
+Specialization: Software Engineering, AI & ML.
+Professional Interest: Research & Development.
+
+Include two CTA buttons:
+- Explore My Work.
+- Download CV.
+The name must dominate the viewport. Use bold black typography and generous whitespace.
+
+Include a subtle entrance animation.
+6. ABOUT SECTION
+Create a two-column layout.
+
+One side:
+A professional portrait photograph.
+
+Other side:
+Heading: "A little about me."
+
+Use the following biography:
+
+"I'm a Computer Science and Engineering graduate with a strong interest in Software Engineering, Artificial Intelligence, Machine Learning, and Research & Development.
+
+I enjoy exploring complex technical challenges, developing practical solutions, and continuously expanding my knowledge of emerging technologies.
+
+My experience includes software development, machine learning experimentation, computer vision, and academic research. I believe in building technology that is technically meaningful, practical, and useful in the real world."
+
+Include education:
+B.Sc. in Computer Science & Engineering.
+BRAC University.
+Graduation: 2025.
+7. SELECTED PROJECTS
+Create a visually impressive two-column project grid.
+
+Each project must contain:
+- Large project image.
+- Project title.
+- Category.
+- Short description.
+- Technologies.
+- View Project link.
+- GitHub link where available.
+Suggested projects:
+1. Crop Pest Recognition Using VGG19-KAN.
+   Category: Artificial Intelligence / Computer Vision.
+2. GhewMeaw.
+   Category: Full-Stack Web Development.
+3. Intelligent Data Analysis.
+   Category: Data Science.
+4. Raspberry Pi Ultrasonic Detection.
+   Category: IoT / Embedded Systems.
+Use professional project mockups, real screenshots, or carefully selected project illustrations.
+
+Do not use random stock images that misrepresent the actual projects.
+
+Create dedicated project-detail pages with overview, problem statement, objectives, methodology, architecture, technology stack, implementation, challenges, results, and relevant links.
+
+Keep project data separate from component code.
+8. SERVICES AND EXPERTISE
+Create four clean numbered horizontal service rows.
+
+01 — Software Engineering.
+02 — Artificial Intelligence & Machine Learning.
+03 — Research & Development.
+04 — Data & Technical Solutions.
+
+Each row should contain a heading, concise description, and small supporting image.
+
+Use subtle dividers and elegant hover interactions.
+9. TECHNICAL SKILLS
+Group technologies into:
+
+Programming:
+Python, JavaScript, Java, C.
+
+Web Development:
+HTML, CSS, JavaScript, React.
+
+AI & Machine Learning:
+TensorFlow, PyTorch, Scikit-learn.
+
+Computer Vision:
+OpenCV, CNN, VGG19.
+
+Database:
+MySQL, SQL.
+
+Tools:
+Git, GitHub, VS Code.
+
+Use clean text-based technology lists and small monochrome icons.
+
+Do not use fake percentage-based skill meters.
+10. RESEARCH AND PUBLICATIONS
+Create a prominent research section highlighting the IEEE publication.
+
+Publication:
+
+"Refining Crop Pest Recognition Performance through Dynamically Adaptable Activation Patterns of Kolmogorov Arnold Networks"
+
+Publisher: IEEE.
+
+Research areas:
+Artificial Intelligence, Computer Vision, Deep Learning.
+
+Architecture: VGG19-KAN.
+
+Dataset: IP102.
+
+Include:
+- Publication title.
+- Research abstract.
+- Methodology.
+- Architecture visualization.
+- Research findings.
+- Read Publication button.
+Publication URL:
+https://ieeexplore.ieee.org/document/10940339
+
+Clearly separate published work from ongoing research and personal experiments.
+11. PROFESSIONAL EXPERIENCE
+Create a clean vertical professional timeline.
+
+Every experience entry must support:
+- Position.
+- Company.
+- Employment period.
+- Employment type.
+- Responsibilities.
+- Relevant technologies.
+Use verified employment information only.
+
+Make the section easy to scan for recruiters.
+12. ACHIEVEMENTS
+Create a minimalist professional achievements section.
+
+Include verifiable:
+- IEEE publication.
+- Academic achievements.
+- Certifications.
+- Research contributions.
+- Professional milestones.
+Do not fabricate awards, client relationships, certifications, or statistics.
+13. TESTIMONIALS
+Create an elegant horizontal testimonial carousel.
+
+Each testimonial includes:
+- Person's name.
+- Designation.
+- Organization.
+- Portrait, if available.
+- Testimonial.
+Use only genuine testimonials with permission.
+
+If there are no testimonials, hide the section gracefully.
+14. FAQ
+Create an accordion-based FAQ section.
+
+Questions:
+- What are your areas of specialization?
+- What technologies do you work with?
+- Are you open to software engineering opportunities?
+- Can you collaborate on AI and ML research?
+- Where can I access your research publications?
+- Are you available for professional collaboration?
+Use plus/minus icons and smooth expand/collapse transitions.
+15. BLOG AND ARTICLES
+Create a three-column article layout on desktop.
+
+Include technical topics such as:
+- Kolmogorov-Arnold Networks.
+- Computer Vision.
+- Machine Learning.
+- Software Engineering.
+- Artificial Intelligence.
+- Research and Development.
+Each article should have a cover image, category, date, title, description, and Read Article link.
+
+Implement individual article pages.
+
+Do not generate fabricated publication dates or claim unpublished content is published.
+16. CONTACT SECTION
+Create a visually powerful contact section.
+
+Main heading:
+
+"HAVE AN INTERESTING PROJECT OR IDEA IN MIND?"
+
+Supporting text:
+
+"Let's connect, exchange ideas, and explore opportunities to build something meaningful together."
+
+Display a large clickable email address.
+
+Add a working contact form with:
+- Name.
+- Email.
+- Subject.
+- Message.
+- Submit button.
+Implement validation, loading state, success feedback, and error handling.
+
+Connect the form to an actual email service or backend. Never simulate successful submissions.
+
+Include LinkedIn, GitHub, and other verified social profiles.
+17. FOOTER
+Create an oversized typographic footer.
+
+Include:
+- ISTIAK AHMED ALIN.
+- Professional tagline.
+- Quick navigation.
+- Social links.
+- Email.
+- Copyright.
+- Back-to-top functionality.
+Maintain the same minimalist aesthetic as the hero section.
+18. ANIMATION AND INTERACTION
+Implement subtle and professional animations:
+- Hero text entrance.
+- Scroll-based section reveals.
+- Project image hover scaling.
+- Button hover transitions.
+- Smooth navigation.
+- FAQ accordion transitions.
+- Image fade-in.
+- Active navigation updates.
+Use Framer Motion only where appropriate.
+
+Respect prefers-reduced-motion.
+
+Avoid heavy animation that negatively affects performance.
+19. RESPONSIVE DESIGN
+Desktop:
+- Large typography.
+- Wide content area.
+- Two-column project grid.
+- Generous whitespace.
+Tablet:
+- Adjust typography.
+- Reduce margins.
+- Maintain readable layouts.
+Mobile:
+- Single-column sections.
+- Hamburger navigation.
+- Responsive hero heading.
+- Full-width project images.
+- Touch-friendly controls.
+- Readable body text.
+- No horizontal overflow.
+Test layouts at 1440px, 1024px, 768px, 390px, and 320px widths.
+20. TECHNICAL REQUIREMENTS
+Use:
+- React.
+- TypeScript.
+- Tailwind CSS.
+- Framer Motion.
+- Lucide React.
+- React Router where needed.
+Organize the application using reusable components and separate data files.
+
+Requirements:
+- Semantic HTML.
+- Accessibility.
+- SEO metadata.
+- Optimized images.
+- Lazy loading.
+- Clean component architecture.
+- Responsive CSS.
+- Proper error handling.
+- Functional navigation.
+- Working project links.
+- Functional contact integration.
+- No console errors.
+- No broken assets.
+- No unnecessary dependencies.
+21. CONTENT AND AUTHENTICITY RULES
+Use the supplied personal information and actual project details.
+
+Never invent:
+- Employment history.
+- Client names.
+- Testimonials.
+- Awards.
+- Certifications.
+- Project results.
+- GitHub URLs.
+- Contact information.
+If information is unavailable, use clearly identified editable placeholders or hide the relevant content.
+
+Keep all personal information, project details, links, images, and social profiles easy to update from a central configuration or data file.
+22. FINAL QUALITY EXPECTATIONS
+The final website should look like a premium professional portfolio designed by an experienced creative studio.
+
+The design should be:
+- Visually distinctive.
+- Clean and elegant.
+- Professional.
+- Fast.
+- Responsive.
+- Accessible.
+- Technically sound.
+- Easy to maintain.
+- Ready for deployment.
+Do not stop at generating a static visual mockup.
+
+Build the actual working website.
+
+Before completion:
+1. Inspect every section.
+2. Test every navigation link.
+3. Test all buttons.
+4. Test the contact form.
+5. Verify project links.
+6. Check responsive layouts.
+7. Check browser console errors.
+8. Fix visual inconsistencies.
+9. Verify image loading.
+10. Ensure all interactive elements work.
+Prioritize design quality, content authenticity, functional completeness, and performance.
+
+The final result should communicate the identity of a serious Software Engineer and IEEE Researcher through the visual quality of a premium creative portfolio.
+
+
+
+
+
+7. How to execute this properly in Google AI Studio
+I recommend not asking Gemini to generate everything in one uncontrolled step. Use the following workflow.
+1. Step 1 — Start the project
+   
+   Open Google AI Studio and enter its coding/building environment.
+   
+   Upload the portfolio reference screenshot. Paste the master prompt above.
+2. Step 2 — Generate the design system
+   
+   Ask Gemini to establish the typography, colors, spacing, navigation, reusable components, and responsive design before implementing all sections.
+3. Step 3 — Build the homepage
+   
+   Implement the navigation, hero, About, projects, services, skills, research, experience, and remaining sections.
+4. Step 4 — Add real content and assets
+   
+   Upload your professional photograph, CV, project screenshots, research diagrams, and actual project links. Replace every placeholder.
+5. Step 5 — Implement functionality
+   
+   Connect the navigation, project details, CV download, contact form, social links, and animations.
+6. Step 6 — Test and refine
+   
+   Preview the website on desktop and mobile. Ask Gemini to fix visual inconsistencies, broken functionality, spacing, and responsive issues.
+7. Step 7 — Deploy
+   
+   Prepare the production build and deploy using a suitable hosting platform such as Vercel or GitHub Pages.
+8. Additional prompts for improving the generated website
+After Gemini generates the first version, use these follow-up prompts individually.
+
+Prompt A — Improve visual quality
+Review the entire portfolio as a senior creative director. Compare the implementation against the uploaded reference screenshot. Improve typography, whitespace, alignment, image proportions, section hierarchy, and visual consistency. Make the design feel more premium, editorial, and sophisticated. Do not introduce unnecessary colors, cards, gradients, or decorative elements. Preserve all existing functionality.
+
+
+
+
+Prompt B — Improve responsiveness
+Audit the entire website at desktop, tablet, and mobile screen sizes. Identify layout problems, typography overflow, horizontal scrolling, image distortion, navigation issues, and inconsistent spacing. Fix all responsive problems without compromising the original visual identity. Ensure the website works at 320px, 390px, 768px, 1024px, and 1440px widths.
+
+
+
+
+Prompt C — Improve functionality
+Perform a complete functional audit of the portfolio. Test every navigation item, CTA, project card, project detail page, CV download, external link, FAQ accordion, contact form, and mobile navigation. Implement missing functionality, fix errors, and remove fake or nonfunctional interactions. Do not claim that any feature works until it has been implemented and tested.
+
+
+
+
+Prompt D — Final professional polish
+Act as a senior UI/UX designer performing the final quality review of a premium personal portfolio. Improve visual hierarchy, consistency, micro-interactions, accessibility, page performance, SEO, and content readability. Remove anything that looks generic or template-generated. Preserve the minimalist black-and-white editorial aesthetic. Deliver a polished, deployment-ready website.
+
+
+
+
+
+9. My final design recommendation
+The most important thing is not to make this website look like an ordinary developer portfolio.
+
+It should look like a personal brand website.
+
+
+
+
+
+
+
+
+readymag.com
+
+
+The visual identity to aim for
+- Oversized personal name.
+- Minimal navigation.
+- Strong editorial typography.
+- Large project previews.
+- Carefully curated research presentation.
+- Generous whitespace.
+- Subtle interactions.
+- A memorable oversized footer.
+
+One important recommendation: your strongest differentiator is the combination of software engineering, AI/ML, and IEEE research. Don't let the design overshadow that. Your first screen should establish your identity, your projects should demonstrate your ability, and your research section should establish credibility.
+
+The ideal outcome is a portfolio that makes a recruiter, engineering manager, or research collaborator understand your professional value within the first 10–15 seconds.
